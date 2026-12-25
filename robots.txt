@@ -1,6 +1,5 @@
 # 나이스발파연구회 — 검색·AI 크롤러 안내 (robots.txt)
 # 이 사이트는 검색과 AI 답변에서 소개되기를 원하므로 아래 검색·AI 크롤러를 모두 허용합니다.
-# 배포 후 아래 Sitemap 주소의 https://nicejoajoa.github.io/niceblast/ 를 실제 GitHub Pages 주소로 바꿔 주세요.
 
 User-agent: *
 Allow: /

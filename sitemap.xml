@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  나이스발파연구회 GEO 홈페이지 사이트맵
+  배포 후 GitHub Pages 주소가 확정되면 이 파일의 <loc> 6줄과
+  index.html·하위 HTML(canonical, og:url, JSON-LD), robots.txt의 Sitemap,
+  llms.txt의 페이지 URL에 있는 https://nicejoajoa.github.io/niceblast/ 를
+  실제 주소로 일괄 치환하세요. (끝의 / 포함)
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://nicejoajoa.github.io/niceblast/</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://nicejoajoa.github.io/niceblast/pile-driving.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://nicejoajoa.github.io/niceblast/demolition.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://nicejoajoa.github.io/niceblast/blasting.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://nicejoajoa.github.io/niceblast/equipment.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://nicejoajoa.github.io/niceblast/standards.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

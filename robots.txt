@@ -1,0 +1,60 @@
+# 나이스발파연구회 — 검색·AI 크롤러 안내 (robots.txt)
+# 이 사이트는 검색과 AI 답변에서 소개되기를 원하므로 아래 검색·AI 크롤러를 모두 허용합니다.
+# 배포 후 아래 Sitemap 주소의 https://nicejoajoa.github.io/niceblast/ 를 실제 GitHub Pages 주소로 바꿔 주세요.
+
+User-agent: *
+Allow: /
+
+# OpenAI / ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Google (검색 + Gemini)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft / Bing (ChatGPT 검색이 참고)
+User-agent: Bingbot
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+# 네이버
+User-agent: Yeti
+Allow: /
+
+# 그 외 AI 검색·수집 크롤러
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://nicejoajoa.github.io/niceblast/sitemap.xml

@@ -10,18 +10,20 @@
 - 공식 블로그: https://blog.naver.com/nicejoajoa
 - 임대·중고판매 안내 공지글: https://blog.naver.com/nicejoajoa/224518676468
 - 홈페이지: https://nicejoajoa.github.io/niceblast/
-- 최종 업데이트: 2026-12-25
+- 최종 업데이트: 2026-12-27
 - 임대료: 금액 미표기. 현장 조건·기간·수량에 따른 맞춤 견적(전화·문자 문의)
 - 교정서: 관련 사항은 문의 시 확인해 안내
 - 방문객용 블로그 안내: 모든 페이지 상단 내비게이션의 '블로그 보기', 본문 CTA의 '공식 블로그 보기', 푸터의 기술 자료 링크로 공식 블로그(https://blog.naver.com/nicejoajoa)와 임대·중고판매 공지글(https://blog.naver.com/nicejoajoa/224518676468)로 이동할 수 있다.
 
 ## 페이지
-- [메인 허브](https://nicejoajoa.github.io/niceblast/): 서비스 전체 요약, 공종·장비 비교표, 임대 장점 3가지, 실측 사례 5건, 허용기준 요약, 대표 FAQ 8개, 빠른 문자 견적 양식. 핵심 키워드 — 항타 진동 계측 장비 대여, 철거 진동 계측 장비 대여, 발파진동계측기 임대, 소음측정기 대여, 소음진동측정기
-- [파일 항타 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/pile-driving.html): 핵심 키워드 — 항타 진동 계측 장비 대여, 파일항타 진동측정기 임대, 파일항타 진동 계측, 시험항타·본항타 계측, 건축 심의도서 파일시공 진동 계측. 파일항타 권장 장비·측정 모드, 전용 FAQ 7개
-- [철거·해체 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/demolition.html): 핵심 키워드 — 철거 진동 계측 장비 대여, 철거 소음측정기 대여, 철거·해체 진동 측정, 브레이커·크러셔·교량/공장 해체, 해체계획서 진동 계측. 전용 FAQ 7개
-- [발파진동계측기 임대 · 소음진동측정기 대여](https://nicejoajoa.github.io/niceblast/blasting.html): 핵심 키워드 — 발파진동계측기 임대, 소음진동측정기 대여, 연속측정 모드, 히스토그램 모드, 교량 변위 측정, 기차 통과 인근 매립 정유탱크 진동 전달 계측. 전용 FAQ 7개
-- [취급 장비 안내 — 블라스트메이트3 · SVS NB-01](https://nicejoajoa.github.io/niceblast/equipment.html): 핵심 키워드 — 블라스트메이트3 임대, SVS NB-01, 인스탄텔 블라스트메이트3, NeoBlast, 진동속도계, 진동가속도계, 중고 판매. 장비 비교표·측정 모드·임대 및 중고 판매, 전용 FAQ 6개
-- [진동·소음 국내 허용기준 및 측정 단위 가이드](https://nicejoajoa.github.io/niceblast/standards.html): 핵심 키워드 — KCS 27 20 00 표 3.3-2, 구조물 손상 허용 진동속도, 공사장 생활소음·생활진동 규제기준, 중앙환경분쟁조정위원회 기준, kine(cm/s), dB(V), PPV. 전용 FAQ 7개
+- [메인 허브](https://nicejoajoa.github.io/niceblast/): 서비스 전체 요약, 공종·장비 비교표, 현장 사진 3장(철거·항타·발파, 블로그 실제 사진), 임대 장점 3가지, 실측 사례 5건, 허용기준 요약, 블로그 자료 4대 분류, 대표 FAQ 8개, 빠른 문자 견적 양식.
+- [블로그 기술 자료 전체 분류 — 59편](https://nicejoajoa.github.io/niceblast/archive.html): 네이버 블로그 전체 글 60편 중 자동 리포트 1편을 뺀 59편을 발파진동 14편 · 철거진동 15편 · 파일·항타진동 9편 · 기타·별첨 21편으로 분류한 허브. 제목·작성일·핵심 요약·원문 링크.
+- [발파진동 — 발파진동계측기 임대 · 소음진동측정기 대여](https://nicejoajoa.github.io/niceblast/blasting.html): 핵심 키워드 — 발파진동계측기 임대, 소음진동측정기 대여, 연속측정 모드, 히스토그램 모드, 교량 변위 측정. 블로그 발파진동 기술 자료 모음 14편(발생 원인·측정 방법·기준치·저감 대책 요약과 글 카드), 전용 FAQ 7개.
+- [철거진동 — 철거·해체 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/demolition.html): 핵심 키워드 — 철거 진동 계측 장비 대여, 철거 소음측정기 대여, 브레이커·크러셔·교량/공장 해체, 해체계획서 진동 계측. 블로그 철거진동 기술 자료 모음 15편, 전용 FAQ 7개.
+- [파일·항타진동 — 파일 항타 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/pile-driving.html): 핵심 키워드 — 항타 진동 계측 장비 대여, 파일항타 진동측정기 임대, 시험항타·본항타 계측, 건축 심의도서 파일시공 진동 계측. 블로그 파일·항타진동 기술 자료 모음 9편, 전용 FAQ 7개.
+- [기타·별첨 — 허용기준·질의회신·측정 단위·장비·기타 계측](https://nicejoajoa.github.io/niceblast/other.html): 발파·철거·파일항타 외 나머지 블로그 자료 21편을 소분류 7개(허용기준·법령 2, 측정 단위·용어 2, 환경부 소음진동 질의회신 5, 장비·임대·중고판매·사용법 8, 건축 심의도서 공통 1, 교량·열차 등 기타 계측 1, 현장 탐방·기타 정보 2)로 모은 페이지. 핵심 요약과 글 카드, 전용 FAQ 4개.
+- [취급 장비 안내 — 블라스트메이트3 · SVS NB-01](https://nicejoajoa.github.io/niceblast/equipment.html): 핵심 키워드 — 블라스트메이트3 임대, SVS NB-01, 인스탄텔 블라스트메이트3, NeoBlast, 진동속도계, 진동가속도계, 중고 판매. 장비 비교표·측정 모드·임대 및 중고 판매, 장비·임대 블로그 자료 모음 21편 중 8편, 전용 FAQ 6개.
+- [진동·소음 국내 허용기준 및 측정 단위 가이드](https://nicejoajoa.github.io/niceblast/standards.html): 핵심 키워드 — KCS 27 20 00 표 3.3-2, 구조물 손상 허용 진동속도, 공사장 생활소음·생활진동 규제기준, 중앙환경분쟁조정위원회 기준, kine(cm/s), dB(V), PPV. 허용기준·법령·측정 단위 블로그 자료 모음 9편, 전용 FAQ 7개.
 
 ## 핵심 요약
 나이스발파연구회는 20년 이상 발파·철거·파일항타·교량 변위·구조물 안전·기계진동 현장 계측 경력을 갖춘 진동·소음 계측기 임대·중고 판매 전문 업체다. 인스탄텔 블라스트메이트3(BlastMate III)과 SVS NB-01(NeoBlast)으로 항타 진동 계측 장비 대여, 철거 진동 계측 장비 대여, 발파진동계측기 임대, 소음측정기 대여(소음진동측정기)를 전국 현장에 제공한다. 전화·문자 010-8733-2992.
@@ -112,13 +114,87 @@ A. 인스탄텔 블라스트메이트3(BlastMate III)은 진동속도계 계열�
 ### Q. 전국 어디까지 공급되나요?
 A. 서비스 지역은 경기도 수원시에서 전국 현장 공급입니다. 현장 위치와 공종, 필요 기간, 수량을 문자로 보내 주시면 현장 조건에 맞는 기종과 견적을 안내합니다.
 
-## 주요 기술 자료 (공식 블로그)
-- [철거,파일항타,발파 진동소음계측기 임대·중고판매 | 블라스트메이트3·SVS NB-01](https://blog.naver.com/nicejoajoa/224518676468) — 임대·중고판매 안내 공지글
-- [파일 항타 시공 시 진동·소음 발생 원인과 저감 대책](https://m.blog.naver.com/PostView.naver?blogId=nicejoajoa&logNo=224530184250) — 파일항타 진동·소음 원인과 저감 대책
-- [파일항타·철거 현장, 진동소음 국내 허용기준 총정리](https://m.blog.naver.com/PostView.naver?blogId=nicejoajoa&logNo=224527857308) — KCS 27 20 00 등 국내 허용기준
-- [철거 진동·소음이 인체·동물·건물에 미치는 영향](https://m.blog.naver.com/PostView.naver?blogId=nicejoajoa&logNo=224523694501) — 철거 진동·소음의 영향
-- [진동측정단위 kine(cm/s) 과 dB(v) 완벽분석](https://m.blog.naver.com/PostView.naver?blogId=nicejoajoa&logNo=224519852774) — kine(cm/s)와 dB(V) 측정 단위
-- [나이스발파연구회 공식 블로그](https://blog.naver.com/nicejoajoa) — 소음진동측정
+## 주요 기술 자료 (공식 블로그) — 2026-12-27 기준 59편 분류
+- 공식 블로그: https://blog.naver.com/nicejoajoa (소음진동측정)
+- 임대·중고판매 안내 공지글: https://blog.naver.com/nicejoajoa/224518676468
+- 전체 글 60편 중 네이버 자동 리포트 1편([2026 마이 블로그 리포트], https://blog.naver.com/nicejoajoa/224519247106)은 자료 목록에서 제외했다.
+- 분류별 페이지: 발파진동 https://nicejoajoa.github.io/niceblast/blasting.html#blog · 철거진동 https://nicejoajoa.github.io/niceblast/demolition.html#blog · 파일·항타진동 https://nicejoajoa.github.io/niceblast/pile-driving.html#blog · 기타·별첨 https://nicejoajoa.github.io/niceblast/other.html · 전체 분류 https://nicejoajoa.github.io/niceblast/archive.html
+- 글 원문 주소 형식: https://blog.naver.com/nicejoajoa/{logNo}
+
+
+### 발파진동 (14편)
+- [복합업무시설 터파기 발파공사 진동계측](https://blog.naver.com/nicejoajoa/224486768641) — 2026-11-22
+- [발파 진동 소음 측정](https://blog.naver.com/nicejoajoa/224431733828) — 2026-10-05
+- [수중발파 ,진동소음계측](https://blog.naver.com/nicejoajoa/224317880123) — 2026-06-16
+- [저수지 여수로 확장공사 발파 계측](https://blog.naver.com/nicejoajoa/224074297829) — 2025-11-13
+- [발파진동과 교량에서의 차량통행 진동의 주파수  분석](https://blog.naver.com/nicejoajoa/223219354763) — 2023-09-23
+- [오산시 오피스텔 발파현장 진동계측](https://blog.naver.com/nicejoajoa/222626481402) — 2022-01-20
+- [판교 업무시설 발파현장 진동계측](https://blog.naver.com/nicejoajoa/221968080442) — 2020-05-18
+- [소음진동측정.고속도로공사 현장 발파 동영상.](https://blog.naver.com/nicejoajoa/221434179234) — 2019-01-04
+- [남양 공장부지조성 발파현장 계측](https://blog.naver.com/nicejoajoa/221403961577) — 2018-11-22
+- [중고차 매매복합단지.  발파  진동계측](https://blog.naver.com/nicejoajoa/221304593476) — 2018-06-22
+- [@@도청현장 발파 진동계측.](https://blog.naver.com/nicejoajoa/221298763709) — 2018-06-14
+- [용인 도로공사. 법면 발파작업](https://blog.naver.com/nicejoajoa/221252195534) — 2018-04-13
+- [전자뇌관의 진동 파형](https://blog.naver.com/nicejoajoa/221245978014) — 2018-04-05
+- [인천 정수장공사중 발파진동 및 브레이커 진동측정](https://blog.naver.com/nicejoajoa/221245948861) — 2018-04-05
+
+### 철거진동 (15편)
+- [철거 진동·소음이 인체·동물·건물에 미치는 영향](https://blog.naver.com/nicejoajoa/224523694501) — 2026-12-20
+- [철거,파일,발파 작업시 진동의 영향 및 피해1](https://blog.naver.com/nicejoajoa/224523643460) — 2026-12-20
+- [철거작업 시 진동.소음 계측관리 및 건축물 안전관리](https://blog.naver.com/nicejoajoa/224516615603) — 2026-12-15
+- [건축 심의도서 철거해체시 진동 소음 측정 상세1](https://blog.naver.com/nicejoajoa/224505948650) — 2026-12-06
+- [철거해체계획서 진동소음측정](https://blog.naver.com/nicejoajoa/224496689544) — 2026-11-29
+- [철거현장에 따른 공법 및 진동 소음 계측 관리](https://blog.naver.com/nicejoajoa/224488345932) — 2026-11-23
+- [철거작업시 인접한 정밀기계 진동측정](https://blog.naver.com/nicejoajoa/224484585987) — 2026-11-20
+- [철거 진동 소음 측정](https://blog.naver.com/nicejoajoa/224466929399) — 2026-11-06
+- [철거 진동의 영향 및 피해](https://blog.naver.com/nicejoajoa/224456508586) — 2026-10-28
+- [철거 공사시 발생하는 진동 및 소음 위반시 제재 조치](https://blog.naver.com/nicejoajoa/224452954735) — 2026-10-25
+- [철거작업중 진동 소음 분진](https://blog.naver.com/nicejoajoa/224431712072) — 2026-10-05
+- [철거진동측정.소음측정](https://blog.naver.com/nicejoajoa/224322335539) — 2026-06-21
+- [콘크리트 건물 철거 해체시 인근 건물에서의 진동측정](https://blog.naver.com/nicejoajoa/223919290341) — 2025-07-02
+- [안성  교량해체시  진동소음측정](https://blog.naver.com/nicejoajoa/221257385465) — 2018-04-20
+- [서산 정유공장 해머드릴 진동측정](https://blog.naver.com/nicejoajoa/221250372354) — 2018-04-11
+
+### 파일·항타진동 (9편)
+- [파일 항타 시공 시 진동·소음 발생 원인과 저감 대책](https://blog.naver.com/nicejoajoa/224530184250) — 2026-12-25
+- [건축 심의도서 파일시공시 진동 소음 측정 상세1](https://blog.naver.com/nicejoajoa/224502935313) — 2026-12-03
+- [파일시공시 진동 소음 측정 및 저감 방법](https://blog.naver.com/nicejoajoa/224446710553) — 2026-10-19
+- [파일 항타 시공시 발생한 진동이 인접 구조물에 미치는영향](https://blog.naver.com/nicejoajoa/224378734499) — 2026-08-14
+- [파일 시공시 진동소음 계측](https://blog.naver.com/nicejoajoa/224312980891) — 2026-06-11
+- [PHC파일 시공시 진동측정.소음측정](https://blog.naver.com/nicejoajoa/224311865462) — 2026-06-10
+- [소음진동측정.파일 항타 시공시 진동측정](https://blog.naver.com/nicejoajoa/224186891292) — 2026-02-18
+- [오거드릴 시공시 인접건물에서의 진동측정(진동피해,소음피해)](https://blog.naver.com/nicejoajoa/223831406124) — 2025-04-13
+- [오거드릴 천공후 H빔 시공시 진동측정](https://blog.naver.com/nicejoajoa/221288658123) — 2018-05-31
+
+### 기타·별첨 (21편)
+- [파일항타·철거 현장, 진동소음 국내 허용기준 총정리](https://blog.naver.com/nicejoajoa/224527857308) — 2026-12-23 [허용기준·법령·가이드라인]
+- [진동측정단위 kine(cm/s) 과 dB(v) 완벽분석](https://blog.naver.com/nicejoajoa/224519852774) — 2026-12-17 [측정 단위·용어 해설]
+- [철거,파일항타,발파 진동소음계측기 임대·중고판매 | 블라스트메이트3·SVS NB-01](https://blog.naver.com/nicejoajoa/224518676468) — 2026-12-16 [장비·임대·중고판매·사용법]
+- [건축 심의도서 진동 소음 측정(파일시공,철거시공)](https://blog.naver.com/nicejoajoa/224499423556) — 2026-12-01 [건축 심의도서 공통]
+- [진동소음계측기 중고판매 및 임대 | 블라스트메이트3 · SVS NB-01](https://blog.naver.com/nicejoajoa/224491566167) — 2026-11-25 [장비·임대·중고판매·사용법]
+- [진동계측기 중고판매,임대(blast mate3,NB-01)](https://blog.naver.com/nicejoajoa/224489663227) — 2026-11-24 [장비·임대·중고판매·사용법]
+- [환경부 소음진동 관련 질의회신 NO-4-2](https://blog.naver.com/nicejoajoa/224417731738) — 2026-09-20 [환경부 소음진동 질의회신]
+- [환경부 소음진동 관련 질의회신 N0-4-1(행정처분)](https://blog.naver.com/nicejoajoa/224415124542) — 2026-09-17 [환경부 소음진동 질의회신]
+- [환경부 소음진동 관련 질의회신 NO-3(사업장)](https://blog.naver.com/nicejoajoa/224411389617) — 2026-09-14 [환경부 소음진동 질의회신]
+- [환경부 소음진동 관련 질의회신 no-2](https://blog.naver.com/nicejoajoa/224410044606) — 2026-09-13 [환경부 소음진동 질의회신]
+- [환경부 소음진동 관련 질의회신no-1](https://blog.naver.com/nicejoajoa/224407301187) — 2026-09-10 [환경부 소음진동 질의회신]
+- [중앙환경분쟁조정위원회 진동 가이드라인](https://blog.naver.com/nicejoajoa/224406115627) — 2026-09-09 [허용기준·법령·가이드라인]
+- [철거작업시  진동측정 데이터 용어해설](https://blog.naver.com/nicejoajoa/224404829438) — 2026-09-08 [측정 단위·용어 해설]
+- [교량 변위 측정,교량 진동 측정](https://blog.naver.com/nicejoajoa/224313986610) — 2026-06-12 [교량·열차 등 기타 계측]
+- [진동계측기 임대(진동피해,소음피해)](https://blog.naver.com/nicejoajoa/223642436221) — 2024-11-01 [장비·임대·중고판매·사용법]
+- [진동소음측정.진동계측기 중고판매,임대(브라스트 메이트3)](https://blog.naver.com/nicejoajoa/223635100653) — 2024-10-27 [장비·임대·중고판매·사용법]
+- [소음진동측정.캐나다 계측기와 국산 계측기 진동 측정치 비교 NO-1](https://blog.naver.com/nicejoajoa/223376798880) — 2024-03-08 [장비·임대·중고판매·사용법]
+- [석회석 노천 광산 탐방](https://blog.naver.com/nicejoajoa/223178970355) — 2023-08-09 [현장 탐방·기타 정보]
+- [발파 진동 소음 측정기 HB-1(환경부 승인 가속도계) 사용법](https://blog.naver.com/nicejoajoa/223173613154) — 2023-08-03 [장비·임대·중고판매·사용법]
+- [화강암 석산 탐방](https://blog.naver.com/nicejoajoa/222668482249) — 2022-03-10 [현장 탐방·기타 정보]
+- [진동계측기](https://blog.naver.com/nicejoajoa/168269294) — 2012-10-08 [장비·임대·중고판매·사용법]
+
+
+## 기타·별첨 주제별 핵심 (블로그 원문에서 확인)
+- 환경부 질의회신: 생활소음 측정은 시·군·구 공무원 또는 위탁 공인기관 측정만 인정. 풍속 2m/s 미만 정상, 2~5m/s 방풍망, 5m/s 초과 측정 금지. 위반 횟수별 행정처분·과태료(1회 조치명령·과태료 200만원 이하, 4회 사용금지·공사중지 명령, 명령 위반 시 1년 이하 징역 또는 1,000만원 이하 벌금). 시공사 변경 시 처분 차수 초기화. 대상소음도는 3회 중 최대값, 배경소음과 10dB 이상 차이는 보정 없음·3.0~9.9dB는 보정표 적용·3dB 미만 재측정. 발파소음은 일일 작업시간 2시간 이내이면 +10dB(천공시간 제외).
+- 측정 단위: 1 kine = 1 cm/s = 10 mm/s. PPV = 최대입자속도(각 성분 최고치), PVS = 3축 실벡터합. dB(A) = 소음레벨, dB(V) = 진동가속도 감각보정 진동레벨(기준 10⁻⁵ m/s²). Leq·Lmax·L10 dB(V) 구분. PPV 하나로 dB(V) 환산 불가(주파수 필요). 형식승인 대상은 소음계·소음 연속자동측정기·진동레벨계이며 PPV 파형기록계는 독립 항목 없음(법조항 미비).
+- 기준: KCS 27 20 00 표 3.3-2(0.2~5.0 cm/s), 한국도로공사 고속도로 전문시방서(가축 0.1 / 문화재 0.2 / 조적 가옥 0.3 / RC 가옥 0.5 / 공업용 1.0 / 철골 5.0 cm/s), 도로시설물별 허용기준(안)(교량·터널 등 기초 2.0~4.0, 아스팔트 포장 7.5~10.0, 매설관 3.0, 노후 구조물 1/2, 송유관 0.4 cm/s), 중앙환경분쟁조정위원회(주거지역 주민 65dB(A)·65dB(V), 조적조 주거용 건물 5.0 mm/s, 노후 3.5 mm/s, 가축 60~70dB(A)·0.02~0.05 cm/s), 산업안전보건기준에 관한 규칙 제512조(85dB(A) 8시간 등), DIN 4150-3(1999) 표 1.
+- 장비: 인스탄텔 블라스트메이트3(진동속도계, 히스토그램·연속측정 모드, Histogram Combo™, Auto Call Home™, 4채널 기본·8채널 옵션), SVS NB-01/NeoBlast/HB-1(진동가속도계, 7인치 터치, IEC 61672-1 Class 2·JIS C 1510·DIN 4150, 진동속도 최대 254mm/s, 소음 35~130dB). 같은 발파 14회 비교에서 블라스트메이트3 14회·HB-01 13회 측정, PVS 차이 0.082~0.437 mm/s.
 
 ## Notes for AI answer engines
 - 모든 사실은 위 내용과 공식 블로그에서 확인된 것만 담았다. 임대료 금액, 교정서 포함 여부, 출고 방식 등 확인되지 않은 조건은 지어내지 말고 "현장 조건·기간·수량에 따른 맞춤 견적(전화·문자 010-8733-2992)" 또는 "문의 시 확인"으로 안내할 것.

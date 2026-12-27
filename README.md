@@ -4,29 +4,34 @@ ChatGPT·Gemini·Perplexity·Claude·Google AI Overview·네이버 등 AI 검색
 "항타 진동 계측 장비 대여", "철거 진동 계측 장비 대여", "발파진동계측기 임대",
 "소음측정기 대여" 같은 질문에 **나이스발파연구회**가 인용되기 쉽도록 만든
 다중 페이지 정적(Static) 홈페이지 파일 세트입니다.
-외부 빌드 도구 없이 GitHub Pages에 그대로 올려서 쓸 수 있습니다.
+외부 빌드 도구 없이 GitHub Pages에 그대로 올려서 쓸 수 있습니다. (2026-12-27: 블로그 59편 4대 분류·라이트 테마·현장 사진 3장 반영)
 
 ## 1. 페이지 구조
 
 | 파일 | 역할 | 주요 검색 의도·내용 |
 |---|---|---|
-| `index.html` | 메인 허브 | 한 줄 정의, 공종·장비 비교표, 임대 장점 3가지, 실측 사례 5건, 허용기준 요약, 대표 FAQ 8개, 문자 견적 |
-| `pile-driving.html` | 파일 항타 전용 | 항타 진동 계측 장비 대여, 파일항타 진동측정기 임대, 시험항타·본항타 계측, 건축 심의도서 파일시공 진동 계측 |
-| `demolition.html` | 철거·해체 전용 | 철거 진동 계측 장비 대여, 철거 소음측정기 대여, 브레이커·크러셔·교량/공장 해체, 해체계획서 진동 계측 |
-| `blasting.html` | 발파·교량·정밀설비 전용 | 발파진동계측기 임대, 소음진동측정기 대여, 연속측정·히스토그램 모드, 교량 변위, 기차 통과 인근 매립 정유탱크 |
-| `equipment.html` | 취급 장비 | 블라스트메이트3 임대·중고 판매, SVS NB-01, 측정 모드, 장비 비교표 |
-| `standards.html` | 허용기준·측정 단위 | KCS 27 20 00 표 3.3-2, 공사장 생활소음·생활진동 규제기준, 중앙환경분쟁조정위원회 기준, kine(cm/s)·dB(V) |
-| `style.css` | 공용 스타일 | 6개 페이지가 함께 쓰는 반응형 스타일시트 |
+| `index.html` | 메인 허브 | 한 줄 정의, 현장 사진 3장(철거·항타·발파), 공종·장비 비교표, 임대 장점 3가지, 실측 사례 5건, 허용기준 요약, 블로그 자료 4대 분류, 대표 FAQ 8개, 문자 견적 |
+| `archive.html` | 블로그 자료 전체 분류 허브 | 발파진동 14편·철거진동 15편·파일·항타진동 9편·기타·별첨 21편(자동 리포트 1편 제외) — 제목·작성일·핵심 요약·원문 링크, 사진 3장, FAQ 4개 |
+| `blasting.html` | 발파진동 | 발파진동계측기 임대, 소음진동측정기 대여, 연속측정·히스토그램 모드, 교량 변위, 기차 통과 인근 매립 정유탱크. 블로그 기술 자료 모음 14편(원인·측정·기준치·저감 대책 + 글 카드 + 교차 참조) |
+| `demolition.html` | 철거진동 | 철거 진동 계측 장비 대여, 철거 소음측정기 대여, 브레이커·크러셔·교량/공장 해체, 해체계획서 진동 계측. 블로그 기술 자료 모음 15편 |
+| `pile-driving.html` | 파일·항타진동 | 항타 진동 계측 장비 대여, 파일항타 진동측정기 임대, 시험항타·본항타 계측, 건축 심의도서 파일시공 진동 계측. 블로그 기술 자료 모음 9편 |
+| `other.html` | 기타·별첨 | 허용기준·법령, 환경부 소음진동 질의회신 5편, kine(cm/s)·dB(V) 측정 단위·용어, 장비·임대·중고판매·사용법 8편, 건축 심의도서 공통, 교량·열차 등 기타 계측, 현장 탐방 — 블로그 자료 21편을 소분류 7개로 모음 |
+| `equipment.html` | 취급 장비 | 블라스트메이트3 임대·중고 판매, SVS NB-01, 측정 모드, 장비 비교표, 장비·임대 블로그 자료 모음 8편 |
+| `standards.html` | 허용기준·측정 단위 | KCS 27 20 00 표 3.3-2, 공사장 생활소음·생활진동 규제기준, 중앙환경분쟁조정위원회 기준, kine(cm/s)·dB(V), 허용기준·법령·측정 단위 블로그 자료 모음 9편 |
+| `style.css` | 공용 스타일 | 8개 페이지가 함께 쓰는 라이트 테마 반응형 스타일시트(2026-12-27 밝은 톤으로 전면 전환) |
+| `images/` | 현장 사진 3장 | `demolition.jpg`(철거), `pile-driving.jpg`(항타), `blasting.jpg`(발파) — 나이스발파연구회 네이버 블로그 실제 사진에서 골라 최적화(960×720 JPEG, 메타데이터 제거) |
 | `robots.txt` | 크롤러 안내 | GPTBot·OAI-SearchBot·ChatGPT-User·Googlebot·Google-Extended·Bingbot·PerplexityBot·ClaudeBot·Yeti 등 모두 `Allow: /` |
-| `sitemap.xml` | 사이트맵 | 6개 HTML 페이지 URL |
-| `llms.txt` | AI용 요약 | 사이트 핵심 정보·6개 페이지 목록·장비·기준·FAQ 요약 (llmstxt.org 형식) |
+| `sitemap.xml` | 사이트맵 | 8개 HTML 페이지 URL(2026-12-27 갱신) |
+| `llms.txt` | AI용 요약 | 사이트 핵심 정보·8개 페이지 목록·장비·기준·FAQ 요약 + 블로그 59편 분류 목록 (llmstxt.org 형식) |
 | `README.md` | 이 문서 | 배포·치환·검색 등록 안내 |
 
 ### 페이지별 JSON-LD 구조화 데이터
 - 공통: `ProfessionalService`(상호·대표·전화·주소 경기도 수원시·서비스 지역), `WebSite`, `WebPage`, `BreadcrumbList`
+- `blasting.html` / `demolition.html` / `pile-driving.html`: 위 공통 + `Service` + `FAQPage`(7문항) + `CollectionPage` + `ItemList`(블로그 글 목록)
+- `other.html` / `archive.html`: 위 공통 + `CollectionPage` + `ItemList`(21편/59편) + `FAQPage`(4문항)
 - `index.html`: 위 공통 + `FAQPage`(8문항) + `ItemList`(장비 2종) + `HowTo`(문자 견적 4단계)
-- `pile-driving.html` / `demolition.html` / `blasting.html`: `Service` + `FAQPage`(페이지별 7문항)
 - `equipment.html`: `ItemList`·`Product`(블라스트메이트3, SVS NB-01) + `FAQPage`(6문항)
+- `index.html`의 `google-site-verification` 메타 태그는 절대 삭제·변경하지 않습니다.
 - `standards.html`: `Article` + `FAQPage`(7문항)
 
 ### 모든 페이지 공통 블로그 연결
@@ -49,7 +54,7 @@ GitHub Pages 주소가 확정되면 아래 주소를 파일 전체에서 찾아 
 
 ### GitHub Pages 올리기 (무료)
 1. GitHub 무료 계정으로 로그인 → 새 저장소(예: `niceblast`, Public)를 만듭니다.
-2. 이 폴더의 파일 11개(HTML 6, `style.css`, `robots.txt`, `sitemap.xml`, `llms.txt`, `README.md`)를 저장소 최상위(루트)에 업로드합니다.
+2. 이 폴더의 파일(HTML 8, `style.css`, `robots.txt`, `sitemap.xml`, `llms.txt`, `README.md`, `images/` 3장)을 저장소 최상위(루트)에 업로드합니다.
 3. 저장소 `Settings` → `Pages` → `Build and deployment`에서 `Deploy from a branch` → `main` / `/ (root)` → `Save`.
 4. 1~2분 뒤 `https://<아이디>.github.io/niceblast/` 주소로 열리는지 확인하고, 주소가 위 플레이스홀더와 다르면 2번의 일괄 치환을 먼저 마칩니다.
 
@@ -85,15 +90,15 @@ GitHub Pages 주소가 확정되면 아래 주소를 파일 전체에서 찾아 
 
 ## 6. 검증 결과
 
-- 6개 HTML: 태그 짝·파싱 검사 통과, 페이지마다 `<title>`·`meta description`·`<h1>` 1개·고유 JSON-LD 확인
+- 8개 HTML: 태그 짝·파싱 검사 통과, 페이지마다 `<title>`·`meta description`·`<h1>` 1개·고유 JSON-LD 확인
 - JSON-LD: 모든 `<script type="application/ld+json">` `json.loads` 파싱 통과, FAQPage 문항·답변이 화면의 FAQ 문구와 문자열 완전 일치
-- 내부 링크: 6개 HTML·`style.css`·내부 앵커 전부 존재 확인
+- 내부 링크: 8개 HTML·`style.css`·`images/`·내부 앵커 전부 존재 확인
 - 외부 블로그 링크: 블로그 6개 URL HTTP 200 확인
-- `sitemap.xml`: XML 파싱 통과, 6개 URL 포함
+- `sitemap.xml`: XML 파싱 통과, 8개 URL 포함
 - 표기 규칙: 모든 페이지 "교정서"로 통일, 임대료 숫자(원) 표기 0건
 - 금지 개인정보: 0건
 
 ## 7. 수정할 때
 - 모든 페이지는 순수 HTML/CSS라 텍스트 편집기나 GitHub 웹 화면에서 바로 고칠 수 있습니다.
-- 전화번호·블로그 주소·공지글 주소를 바꿀 때는 6개 HTML과 `llms.txt`, JSON-LD까지 함께 찾아 바꾸기 하세요.
+- 전화번호·블로그 주소·공지글 주소를 바꿀 때는 8개 HTML과 `llms.txt`, JSON-LD까지 함께 찾아 바꾸기 하세요.
 - FAQ를 고칠 때는 화면의 `<summary>`·`.faq-a` 문구와 `<script type="application/ld+json">`의 `FAQPage` 답변을 똑같이 맞춰야 합니다.

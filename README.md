@@ -29,8 +29,9 @@ ChatGPT·Gemini·Perplexity·Claude·Google AI Overview·네이버 등 AI 검색
 - 공통: `ProfessionalService`(상호·대표·전화·주소 경기도 수원시·서비스 지역), `WebSite`, `WebPage`, `BreadcrumbList`
 - `blasting.html` / `demolition.html` / `pile-driving.html`: 위 공통 + `Service` + `FAQPage`(7문항) + `CollectionPage` + `ItemList`(블로그 글 목록)
 - `other.html` / `archive.html`: 위 공통 + `CollectionPage` + `ItemList`(21편/60편) + `FAQPage`(4문항)
-- `index.html`: 위 공통 + `FAQPage`(8문항) + `ItemList`(장비 2종) + `HowTo`(문자 견적 4단계)
-- `equipment.html`: `ItemList`·`Product`(블라스트메이트3, SVS NB-01) + `FAQPage`(6문항)
+- `index.html`: 위 공통 + `FAQPage`(8문항) + `ItemList`(장비 2종, 각각 `Service`) + `HowTo`(문자 견적 4단계)
+- `equipment.html`: `Service`(블라스트메이트3 `#blastmate3`, SVS NB-01 `#svs-nb-01`) + `ItemList`(두 `Service`를 `@id`로 참조) + `FAQPage`(6문항)
+- 두 장비는 2026-12-28 Google Search Console '제품 스니펫' 오류(offers·review·aggregateRating 누락) 해소를 위해 `Product` 대신 `Service`로 선언합니다(임대료 금액 미표기·실제 후기 없음 원칙 유지).
 - `index.html`의 `google-site-verification` 메타 태그는 절대 삭제·변경하지 않습니다.
 - `standards.html`: `Article` + `FAQPage`(7문항)
 

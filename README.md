@@ -19,7 +19,7 @@ ChatGPT·Gemini·Perplexity·Claude·Google AI Overview·네이버 등 AI 검색
 | `equipment.html` | 취급 장비 | 블라스트메이트3 임대·중고 판매, SVS NB-01, 측정 모드, 장비 비교표, 장비·임대 블로그 자료 모음 8편 |
 | `standards.html` | 허용기준·측정 단위 | KCS 27 20 00 표 3.3-2, 공사장 생활소음·생활진동 규제기준, 중앙환경분쟁조정위원회 기준, kine(cm/s)·dB(V), 허용기준·법령·측정 단위 블로그 자료 모음 9편 |
 | `style.css` | 공용 스타일 | 8개 페이지가 함께 쓰는 라이트 테마 반응형 스타일시트(2026-12-27 밝은 톤으로 전면 전환) |
-| `images/` | 현장 사진 3장 | `demolition.jpg`(철거), `pile-driving.jpg`(항타), `blasting.jpg`(발파) — 나이스발파연구회 네이버 블로그 실제 사진에서 골라 최적화(960×720 JPEG, 메타데이터 제거) |
+| `images/` | 사진 6장 | 현장 사진 3장 `demolition.jpg`(철거), `pile-driving.jpg`(항타), `blasting.jpg`(발파) — 나이스발파연구회 네이버 블로그 실제 사진에서 골라 최적화(960×720 JPEG, 메타데이터 제거). 대표 이미지 `og-instrument.jpg`(1200×630 JPEG, 네이버 블로그 대표 프로필의 블라스트메이트3 계측기 세트 사진, 메타데이터 제거), `favicon.png`(96×96), `apple-touch-icon.png`(180×180) — 파란 NB 로고 |
 | `robots.txt` | 크롤러 안내 | GPTBot·OAI-SearchBot·ChatGPT-User·Googlebot·Google-Extended·Bingbot·PerplexityBot·ClaudeBot·Yeti 등 모두 `Allow: /` |
 | `sitemap.xml` | 사이트맵 | 8개 HTML 페이지 URL(2026-12-27 갱신) |
 | `llms.txt` | AI용 요약 | 사이트 핵심 정보·8개 페이지 목록·장비·기준·FAQ 요약 + 블로그 59편 분류 목록 (llmstxt.org 형식) |
@@ -54,7 +54,7 @@ GitHub Pages 주소가 확정되면 아래 주소를 파일 전체에서 찾아 
 
 ### GitHub Pages 올리기 (무료)
 1. GitHub 무료 계정으로 로그인 → 새 저장소(예: `niceblast`, Public)를 만듭니다.
-2. 이 폴더의 파일(HTML 8, `style.css`, `robots.txt`, `sitemap.xml`, `llms.txt`, `README.md`, `images/` 3장)을 저장소 최상위(루트)에 업로드합니다.
+2. 이 폴더의 파일(HTML 8, `style.css`, `robots.txt`, `sitemap.xml`, `llms.txt`, `README.md`, `images/` 6장)을 저장소 최상위(루트)에 업로드합니다.
 3. 저장소 `Settings` → `Pages` → `Build and deployment`에서 `Deploy from a branch` → `main` / `/ (root)` → `Save`.
 4. 1~2분 뒤 `https://<아이디>.github.io/niceblast/` 주소로 열리는지 확인하고, 주소가 위 플레이스홀더와 다르면 2번의 일괄 치환을 먼저 마칩니다.
 

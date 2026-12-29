@@ -10,16 +10,16 @@
 - 공식 블로그: https://blog.naver.com/nicejoajoa
 - 임대·중고판매 안내 공지글: https://blog.naver.com/nicejoajoa/224518676468
 - 홈페이지: https://nicejoajoa.github.io/niceblast/
-- 최종 업데이트: 2026-12-28
+- 최종 업데이트: 2026-12-29
 - 임대료: 금액 미표기. 현장 조건·기간·수량에 따른 맞춤 견적(전화·문자 문의)
 - 교정서: 관련 사항은 문의 시 확인해 안내
 - 방문객용 블로그 안내: 모든 페이지 상단 내비게이션의 '블로그 보기', 본문 CTA의 '공식 블로그 보기', 푸터의 기술 자료 링크로 공식 블로그(https://blog.naver.com/nicejoajoa)와 임대·중고판매 공지글(https://blog.naver.com/nicejoajoa/224518676468)로 이동할 수 있다.
 
 ## 페이지
 - [메인 허브](https://nicejoajoa.github.io/niceblast/): 서비스 전체 요약, 공종·장비 비교표, 현장 사진 3장(철거·항타·발파, 블로그 실제 사진), 임대 장점 3가지, 실측 사례 5건, 허용기준 요약, 블로그 자료 4대 분류, 대표 FAQ 8개, 빠른 문자 견적 양식.
-- [블로그 기술 자료 전체 분류 — 61편](https://nicejoajoa.github.io/niceblast/archive.html): 네이버 블로그 전체 글 62편 중 자동 리포트 1편을 뺀 61편을 발파진동 14편 · 철거진동 16편 · 파일·항타진동 9편 · 기타·별첨 22편으로 분류한 허브. 제목·작성일·핵심 요약·원문 링크.
+- [블로그 기술 자료 전체 분류 — 62편](https://nicejoajoa.github.io/niceblast/archive.html): 네이버 블로그 전체 글 63편 중 자동 리포트 1편을 뺀 62편을 발파진동 14편 · 철거진동 17편 · 파일·항타진동 9편 · 기타·별첨 22편으로 분류한 허브. 제목·작성일·핵심 요약·원문 링크.
 - [발파진동 — 발파진동계측기 임대 · 소음진동측정기 대여](https://nicejoajoa.github.io/niceblast/blasting.html): 핵심 키워드 — 발파진동계측기 임대, 소음진동측정기 대여, 연속측정 모드, 히스토그램 모드, 교량 변위 측정. 블로그 발파진동 기술 자료 모음 14편(발생 원인·측정 방법·기준치·저감 대책 요약과 글 카드), 전용 FAQ 7개.
-- [철거진동 — 철거·해체 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/demolition.html): 핵심 키워드 — 철거 진동 계측 장비 대여, 철거 소음측정기 대여, 브레이커·크러셔·교량/공장 해체, 해체계획서 진동 계측. 블로그 철거진동 기술 자료 모음 16편, 전용 FAQ 7개.
+- [철거진동 — 철거·해체 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/demolition.html): 핵심 키워드 — 철거 진동 계측 장비 대여, 철거 소음측정기 대여, 브레이커·크러셔·교량/공장 해체, 해체계획서 진동 계측. 블로그 철거진동 기술 자료 모음 17편, 전용 FAQ 7개.
 - [파일·항타진동 — 파일 항타 진동·소음 계측 장비 대여](https://nicejoajoa.github.io/niceblast/pile-driving.html): 핵심 키워드 — 항타 진동 계측 장비 대여, 파일항타 진동측정기 임대, 시험항타·본항타 계측, 건축 심의도서 파일시공 진동 계측. 블로그 파일·항타진동 기술 자료 모음 9편, 전용 FAQ 7개.
 - [기타·별첨 — 허용기준·질의회신·측정 단위·장비·기타 계측](https://nicejoajoa.github.io/niceblast/other.html): 발파·철거·파일항타 외 나머지 블로그 자료 22편을 소분류 7개(허용기준·법령 2, 측정 단위·용어 2, 환경부 소음진동 질의회신 5, 장비·임대·중고판매·사용법 9, 건축 심의도서 공통 1, 교량·열차 등 기타 계측 1, 현장 탐방·기타 정보 2)로 모은 페이지. 핵심 요약과 글 카드, 전용 FAQ 4개.
 - [취급 장비 안내 — 블라스트메이트3 · SVS NB-01](https://nicejoajoa.github.io/niceblast/equipment.html): 핵심 키워드 — 블라스트메이트3 임대, SVS NB-01, 인스탄텔 블라스트메이트3, NeoBlast, 진동속도계, 진동가속도계, 중고 판매. 장비 비교표·측정 모드·임대 및 중고 판매, 장비·임대 블로그 자료 모음 22편 중 9편, 전용 FAQ 6개.
@@ -114,10 +114,10 @@ A. 인스탄텔 블라스트메이트3(BlastMate III)은 진동속도계 계열�
 ### Q. 전국 어디까지 공급되나요?
 A. 서비스 지역은 경기도 수원시에서 전국 현장 공급입니다. 현장 위치와 공종, 필요 기간, 수량을 문자로 보내 주시면 현장 조건에 맞는 기종과 견적을 안내합니다.
 
-## 주요 기술 자료 (공식 블로그) — 2026-12-28 기준 61편 분류
+## 주요 기술 자료 (공식 블로그) — 2026-12-29 기준 62편 분류
 - 공식 블로그: https://blog.naver.com/nicejoajoa (소음진동측정)
 - 임대·중고판매 안내 공지글: https://blog.naver.com/nicejoajoa/224518676468
-- 전체 글 62편 중 네이버 자동 리포트 1편([2026 마이 블로그 리포트], https://blog.naver.com/nicejoajoa/224519247106)은 자료 목록에서 제외했다.
+- 전체 글 63편 중 네이버 자동 리포트 1편([2026 마이 블로그 리포트], https://blog.naver.com/nicejoajoa/224519247106)은 자료 목록에서 제외했다.
 - 분류별 페이지: 발파진동 https://nicejoajoa.github.io/niceblast/blasting.html#blog · 철거진동 https://nicejoajoa.github.io/niceblast/demolition.html#blog · 파일·항타진동 https://nicejoajoa.github.io/niceblast/pile-driving.html#blog · 기타·별첨 https://nicejoajoa.github.io/niceblast/other.html · 전체 분류 https://nicejoajoa.github.io/niceblast/archive.html
 - 글 원문 주소 형식: https://blog.naver.com/nicejoajoa/{logNo}
 
@@ -138,7 +138,8 @@ A. 서비스 지역은 경기도 수원시에서 전국 현장 공급입니다. 
 - [전자뇌관의 진동 파형](https://blog.naver.com/nicejoajoa/221245978014) — 2018-04-05
 - [인천 정수장공사중 발파진동 및 브레이커 진동측정](https://blog.naver.com/nicejoajoa/221245948861) — 2018-04-05
 
-### 철거진동 (16편)
+### 철거진동 (17편)
+- [철거진동·항타진동 민원 대응 5단계 | 구청 점검부터 환경분쟁조정까지 계측 증빙(PPV,dB(A),dB(V))](https://blog.naver.com/nicejoajoa/224534945487) — 2026-12-29
 - [철거진동 원인과 해결책, 민원·균열 어떻게 대비할까? (진동측정기·소음측정기 대여 안내)](https://blog.naver.com/nicejoajoa/224532357324) — 2026-12-27
 - [철거 진동·소음이 인체·동물·건물에 미치는 영향](https://blog.naver.com/nicejoajoa/224523694501) — 2026-12-20
 - [철거,파일,발파 작업시 진동의 영향 및 피해1](https://blog.naver.com/nicejoajoa/224523643460) — 2026-12-20
